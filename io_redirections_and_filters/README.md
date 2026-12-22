@@ -11,4 +11,4 @@
 - `8-cwd_state`: writes the output of ls -la into the file ls_cwd_content.
 - `9-duplicate_last_line`: duplicates the last line of the file iacta.
 - `10-no_more_js`: deletes all regular files with a .js extension in the current directory and its subfolders.
-- `11-directories`: counts the directories and subdirectories in the current directory.
+- `11-directories`: counts the directories and subdirectories in the current directory.- `12-newest_files`: displays the 10 newest files in the current directory.
