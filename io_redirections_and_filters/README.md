@@ -24,5 +24,6 @@
 - `22-users_and_homes`: displays all users and their home directories, sorted by user.
 - `23-empty_casks`: displays the names of all empty files and directories
 - `24-gifs`: lists all .gif files without their extensions, sorted case-insensitively.
-- `25-acrostic`: decodes acrostics using the first letter of each line..
+- `25-acrostic`: decodes acrostics using the first letter of each line.
+- `26-the_biggest_fan`: displays the 11 hosts or IP addresses with the most requests..
 
