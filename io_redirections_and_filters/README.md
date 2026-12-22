@@ -22,5 +22,7 @@
 - `19-AZ`: replaces all A and c characters from input with Z and e
 - `20-hiago`: removes all letters c and C from input..
 - `22-users_and_homes`: displays all users and their home directories, sorted by user.
-- `23-empty_casks`: displays the names of all empty files and directories.
+- `23-empty_casks`: displays the names of all empty files and directories
+- `24-gifs`: lists all .gif files without their extensions, sorted case-insensitively.
+.
 
