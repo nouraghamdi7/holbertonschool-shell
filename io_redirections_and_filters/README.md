@@ -21,3 +21,5 @@
 - `18-letteronly`: displays the lines of /etc/ssh/sshd_config that start with a letter..
 - `19-AZ`: replaces all A and c characters from input with Z and e
 - `20-hiago`: removes all letters c and C from input..
+git add 21-reverse README.md
+
