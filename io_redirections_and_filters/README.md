@@ -17,4 +17,5 @@
 - `14-findthatword`: displays the lines containing "root" in /etc/passwd.
 - `15-countthatword`: displays the number of lines containing "bin" in /etc/passwd.
 - `16-whatsnext`: displays lines containing "root" and the 3 lines after them in /etc/passwd.
-- `17-hidethisword`: displays the lines of /etc/passwd that do not contain "bin".
+- `17-hidethisword`: displays the lines of /etc/passwd that do not contain "bin"
+- `18-letteronly`: displays the lines of /etc/ssh/sshd_config that start with a letter..
